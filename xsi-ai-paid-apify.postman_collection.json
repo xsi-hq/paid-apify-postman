@@ -8,7 +8,7 @@
       "name": "PDF to Markdown for AI & RAG: Tables, OCR, Chunks",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/pdf-to-markdown (https://apify.com/xsi/pdf-to-markdown). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/pdf-to-markdown (https://apify.com/xsi/pdf-to-markdown). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/pdf-to-markdown-action",
           "type": "text/plain"
         },
         "url": {
@@ -57,7 +57,7 @@
       "name": "Sitemap URL Extractor: All URLs, Lastmod & Status",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/sitemap-url-extractor (https://apify.com/xsi/sitemap-url-extractor). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/sitemap-url-extractor (https://apify.com/xsi/sitemap-url-extractor). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/sitemap-url-extractor-action",
           "type": "text/plain"
         },
         "url": {
@@ -106,7 +106,7 @@
       "name": "Career Site Jobs API: Company Job Postings Feed",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/ats-jobs-api (https://apify.com/xsi/ats-jobs-api). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/ats-jobs-api (https://apify.com/xsi/ats-jobs-api). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/ats-jobs-api-action",
           "type": "text/plain"
         },
         "url": {
@@ -155,7 +155,7 @@
       "name": "Tech Stack Detector: BuiltWith & Wappalyzer Alternative",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/tech-stack-detector (https://apify.com/xsi/tech-stack-detector). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/tech-stack-detector (https://apify.com/xsi/tech-stack-detector). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/tech-stack-detector-action",
           "type": "text/plain"
         },
         "url": {
@@ -204,7 +204,7 @@
       "name": "Domain Availability Checker: RDAP Lookup & Expiry",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/domain-rdap-checker (https://apify.com/xsi/domain-rdap-checker). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/domain-rdap-checker (https://apify.com/xsi/domain-rdap-checker). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/domain-rdap-checker-action",
           "type": "text/plain"
         },
         "url": {
@@ -253,7 +253,7 @@
       "name": "Website Brand Kit: Logo, Colors, Fonts & Socials",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/website-brand-kit (https://apify.com/xsi/website-brand-kit). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/website-brand-kit (https://apify.com/xsi/website-brand-kit). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/website-brand-kit-action",
           "type": "text/plain"
         },
         "url": {
@@ -302,7 +302,7 @@
       "name": "SaaS Pricing Page Extractor: Plans, Prices & Limits to JSON",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/saas-pricing-page-extractor (https://apify.com/xsi/saas-pricing-page-extractor). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/saas-pricing-page-extractor (https://apify.com/xsi/saas-pricing-page-extractor). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/saas-pricing-page-extractor-action",
           "type": "text/plain"
         },
         "url": {
@@ -351,7 +351,7 @@
       "name": "Official Company Registries: France SIRENE + GLEIF LEI",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/official-company-registries (https://apify.com/xsi/official-company-registries). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/official-company-registries (https://apify.com/xsi/official-company-registries). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/official-company-registries-action",
           "type": "text/plain"
         },
         "url": {
@@ -400,7 +400,7 @@
       "name": "AI Agent & AI Search Readiness Audit: llms.txt, Schema",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/agent-readiness-audit (https://apify.com/xsi/agent-readiness-audit). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/agent-readiness-audit (https://apify.com/xsi/agent-readiness-audit). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/agent-readiness-audit-action",
           "type": "text/plain"
         },
         "url": {
@@ -449,7 +449,7 @@
       "name": "Web Bot Auth Monitor: JWKS, Agent Card, Key Health",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/web-bot-auth-identity-monitor (https://apify.com/xsi/web-bot-auth-identity-monitor). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/web-bot-auth-identity-monitor (https://apify.com/xsi/web-bot-auth-identity-monitor). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/web-bot-auth-identity-monitor-action",
           "type": "text/plain"
         },
         "url": {
@@ -498,7 +498,7 @@
       "name": "MCP Conformance & Interop QA: Auth, Staging vs Prod",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/mcp-remote-conformance-interop-qa (https://apify.com/xsi/mcp-remote-conformance-interop-qa). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/mcp-remote-conformance-interop-qa (https://apify.com/xsi/mcp-remote-conformance-interop-qa). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/mcp-remote-conformance-interop-qa-action",
           "type": "text/plain"
         },
         "url": {
@@ -547,7 +547,7 @@
       "name": "ERC-8004 Agent Registration Validator",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/erc8004-agent-registration-validator (https://apify.com/xsi/erc8004-agent-registration-validator). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/erc8004-agent-registration-validator (https://apify.com/xsi/erc8004-agent-registration-validator). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/erc8004-agent-registration-validator-action",
           "type": "text/plain"
         },
         "url": {
@@ -596,7 +596,7 @@
       "name": "AGENTS.md Validator: Coding-Agent Instructions QA",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/agents-md-validator (https://apify.com/xsi/agents-md-validator). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/agents-md-validator (https://apify.com/xsi/agents-md-validator). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/agents-md-validator-action",
           "type": "text/plain"
         },
         "url": {
@@ -645,7 +645,7 @@
       "name": "Agent Skills Discovery: SKILL.md Index Finder",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/agent-skills-discovery (https://apify.com/xsi/agent-skills-discovery). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/agent-skills-discovery (https://apify.com/xsi/agent-skills-discovery). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/agent-skills-discovery-action",
           "type": "text/plain"
         },
         "url": {
@@ -694,7 +694,7 @@
       "name": "MCP Server Card Validator: .well-known/mcp.json QA",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/mcp-server-card-validator (https://apify.com/xsi/mcp-server-card-validator). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/mcp-server-card-validator (https://apify.com/xsi/mcp-server-card-validator). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/mcp-server-card-validator-action",
           "type": "text/plain"
         },
         "url": {
@@ -743,7 +743,7 @@
       "name": "OAuth Protected Resource Validator for MCP (RFC 9728)",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/oauth-protected-resource-validator (https://apify.com/xsi/oauth-protected-resource-validator). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/oauth-protected-resource-validator (https://apify.com/xsi/oauth-protected-resource-validator). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/oauth-protected-resource-validator-action",
           "type": "text/plain"
         },
         "url": {
@@ -792,7 +792,7 @@
       "name": "C2PA & AI Disclosure Validator: Credentials, IPTC, Diff",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/c2pa-ai-disclosure-validator (https://apify.com/xsi/c2pa-ai-disclosure-validator). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/c2pa-ai-disclosure-validator (https://apify.com/xsi/c2pa-ai-disclosure-validator). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/c2pa-ai-disclosure-validator-action",
           "type": "text/plain"
         },
         "url": {
@@ -841,7 +841,7 @@
       "name": "x402 Payment Verifier: 402, Bazaar, Expected vs Observed",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/x402-payment-requirements-verifier (https://apify.com/xsi/x402-payment-requirements-verifier). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/x402-payment-requirements-verifier (https://apify.com/xsi/x402-payment-requirements-verifier). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/x402-payment-requirements-verifier-action",
           "type": "text/plain"
         },
         "url": {
@@ -890,7 +890,7 @@
       "name": "Agent Tool Schema Linter: Strict, MCP, Anthropic, Gemini",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/agent-tool-schema-linter (https://apify.com/xsi/agent-tool-schema-linter). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/agent-tool-schema-linter (https://apify.com/xsi/agent-tool-schema-linter). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/agent-tool-schema-linter-action",
           "type": "text/plain"
         },
         "url": {
@@ -939,7 +939,7 @@
       "name": "MCP Tool Change & Agent Skills Security Monitor",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/mcp-tool-change-monitor (https://apify.com/xsi/mcp-tool-change-monitor). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/mcp-tool-change-monitor (https://apify.com/xsi/mcp-tool-change-monitor). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/mcp-tool-change-monitor-action",
           "type": "text/plain"
         },
         "url": {
@@ -988,7 +988,7 @@
       "name": "OpenAPI Spec Finder & Breaking-Change Diff + Agent Tools",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/openapi-spec-finder-diff (https://apify.com/xsi/openapi-spec-finder-diff). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/openapi-spec-finder-diff (https://apify.com/xsi/openapi-spec-finder-diff). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/openapi-spec-finder-diff-action",
           "type": "text/plain"
         },
         "url": {
@@ -1037,7 +1037,7 @@
       "name": "Federal Register and eCFR for AI Agents",
       "request": {
         "description": {
-          "content": "Runs the paid Apify Actor xsi/federal-register-ecfr-for-agents (https://apify.com/xsi/federal-register-ecfr-for-agents). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com",
+          "content": "Runs the paid Apify Actor xsi/federal-register-ecfr-for-agents (https://apify.com/xsi/federal-register-ecfr-for-agents). The body is the Actor public example input. Replace the collection variable APIFY_TOKEN (YOUR_APIFY_TOKEN) with your own Apify API token. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Public site: https://xsi-ai.com GitHub Action: https://github.com/xsi-hq/federal-register-ecfr-for-agents-action",
           "type": "text/plain"
         },
         "url": {
@@ -1109,7 +1109,7 @@
     "name": "XSI-Ai paid Apify Actors",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "description": {
-      "content": "Importable Postman Collection v2.1 for the 22 paid Apify Actors in the XSI-Ai catalog. Import this file in Postman (Import, then choose the file). Set the collection variable APIFY_TOKEN to your own Apify API token; the published value is the placeholder YOUR_APIFY_TOKEN. Each request POSTs to https://api.apify.com/v2/acts/xsi~<slug>/run-sync-get-dataset-items?maxTotalChargeUsd=1 with the Actor public example input. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Paused Actors are not included. Public site: https://xsi-ai.com. Catalog: https://github.com/xsi-hq/paid-apify-catalog",
+      "content": "Importable Postman Collection v2.1 for the 22 paid Apify Actors in the XSI-Ai catalog. Import this file in Postman (Import, then choose the file). Set the collection variable APIFY_TOKEN to your own Apify API token; the published value is the placeholder YOUR_APIFY_TOKEN. Each request POSTs to https://api.apify.com/v2/acts/xsi~<slug>/run-sync-get-dataset-items?maxTotalChargeUsd=1 with the Actor public example input. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. Paused Actors are not included. Public site: https://xsi-ai.com. Catalog: https://github.com/xsi-hq/paid-apify-catalog Each Actor also has a GitHub Action repository, xsi-hq/<slug>-action, linked in that request description.",
       "type": "text/plain"
     }
   }
